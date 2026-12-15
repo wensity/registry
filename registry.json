@@ -456,8 +456,8 @@
     {
       "name": "github-activity-grid",
       "type": "registry:block",
-      "title": "GitHub-Style Activity Grid",
-      "description": "365 squares sharing one tooltip that flies between days on rails, with a reveal that ripples backward from today.",
+      "title": "GitHub Contribution Graph",
+      "description": "A GitHub contribution graph for React: a year of days as a calendar heatmap, with one tooltip that glides between squares.",
       "categories": [
         "Heavy SaaS Blocks",
         "wensity",
