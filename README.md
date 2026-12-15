@@ -24,7 +24,7 @@ runtime dependency on Wensity and no theme provider to wire up.
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src=".github/media/github-activity-grid.gif" alt="GitHub-style activity grid with a shared tooltip following the cursor" width="100%">
+      <img src=".github/media/github-activity-grid.gif" alt="GitHub contribution graph with a shared tooltip following the cursor" width="100%">
       <br><sub><code>github-activity-grid</code></sub>
     </td>
     <td width="50%" align="center">
@@ -153,7 +153,7 @@ Larger composed blocks for dashboards and product pages.
 
 | Item | Name | Description | Install |
 | --- | --- | --- | --- |
-| [`github-activity-grid`](https://ui.wensity.com/components/github-activity-grid) | GitHub-Style Activity Grid | 365 squares, one shared tooltip, and a cascading reveal that ripples backward from today. | `npx shadcn@latest add @wensity/github-activity-grid` |
+| [`github-activity-grid`](https://ui.wensity.com/components/github-activity-grid) | GitHub Contribution Graph | A year of days as a calendar heatmap, with one shared tooltip that glides between squares. | `npx shadcn@latest add @wensity/github-activity-grid` |
 
 ### UI Primitives
 
