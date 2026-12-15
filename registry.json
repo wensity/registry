@@ -1663,7 +1663,7 @@
       "name": "chart",
       "type": "registry:block",
       "title": "Chart",
-      "description": "React charts on Recharts with line, bar, area, pie, and radar views plus an interactive bar chart, themed through CSS variables with matching tooltips.",
+      "description": "Recharts components for React: line, bar, area, pie, and radar examples plus an interactive bar chart, themed through CSS variables with matching tooltips.",
       "categories": [
         "UI Primitives",
         "wensity",
@@ -2040,7 +2040,6 @@
       ],
       "dependencies": [
         "@base-ui/react",
-        "framer-motion",
         "@tabler/icons-react"
       ],
       "href": "https://raw.githubusercontent.com/wensity/registry/main/number-input.json",
